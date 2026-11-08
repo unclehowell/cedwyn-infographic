@@ -10,17 +10,9 @@
   "status",
   "page"
  ],
- "synced_utc": "2026-11-07T21:10:44Z",
- "count": 32,
+ "synced_utc": "2026-11-08T06:41:46Z",
+ "count": 40,
  "not_in_central": [
-  "EV-0259",
-  "EV-0263",
-  "EV-0269",
-  "EV-0270",
-  "EV-0276",
-  "EV-0278",
-  "EV-0288",
-  "EV-0291",
   "EV-0424"
  ],
  "items": {
@@ -311,6 +303,78 @@
    "date_sort": "1940",
    "status": "HELD (public online copy)",
    "page": "/research/evidence/ev-0220-leckwith-woods-wgr-gift-1940-1942/"
+  },
+  "EV-0259": {
+   "id": "EV-0259",
+   "kind": "evidence",
+   "title": "Western Mail, 18 March and 28 October 1955: Cardiff held a 176-acre Leckwith Woods “bought … for a nominal sum in 1942” and leased 106 acres to the Forestry Commission for 999 years; measured against today’s boundaries, Leckwith Woods lies wholly outside Llandough",
+   "date_display": "18 March 1955; 28 October 1955",
+   "date_sort": "1955-03-18",
+   "status": "SOURCE PENDING (snippets only); measurement HELD",
+   "page": "https://research.bucklerfamily.estate/evidence/ev-0259-leckwith-woods-1955-cardiff-forestry-commission-lease-and-boundary-measure/"
+  },
+  "EV-0263": {
+   "id": "EV-0263",
+   "kind": "evidence",
+   "title": "Commons Registration Act 1965 s.5 and SI 1968/989: registrations were publicised by public notice only; Glamorgan County Council’s London Gazette notices of 22 October 1968 and 24 October 1969; second objection period for VG41 ran 1 May 1970 – 31 July 1972",
+   "date_display": "1968–1972 (objection period ended 31 July 1972)",
+   "date_sort": "1972-07-31",
+   "status": "HELD (texts read 19 Oct 2026); the 1970 Glamorgan second-period notice listing VG41 NOT FOUND (Gazette OCR)",
+   "page": "https://research.bucklerfamily.estate/evidence/ev-0263-commons-registration-1965-publicity-glamorgan-notices-vg41/"
+  },
+  "EV-0269": {
+   "id": "EV-0269",
+   "kind": "evidence",
+   "title": "TNA WA 9/49 (and WA 9/48, 9/50, 9/54–55, 9/59–63): Land Authority for Wales Board minutes and papers, 1988–1990, covering the November 1988 purchase of sites from Lavernock to Leckwith including plots at Llandough (catalogue entries)",
+   "date_display": "21 October – 25 November 1988 (WA 9/49)",
+   "date_sort": "1988-11-25",
+   "status": "SOURCE PENDING (not seen)",
+   "page": "https://research.bucklerfamily.estate/evidence/ev-0269-tna-wa-9-49-land-authority-for-wales-board-1988/"
+  },
+  "EV-0270": {
+   "id": "EV-0270",
+   "kind": "evidence",
+   "title": "Press set, 1988–1995: BP Pension Fund sold about 1,300 acres of Welsh land to Intercontinental Land & Development (Cardiff) Ltd for £29,375,400 (Oct 1988); the Land Authority for Wales bought plots at Llandough (Nov 1988), later passing Leckwith/Llandough woods to South Glamorgan County Council (1994–95)",
+   "date_display": "October 1988 – 1995",
+   "date_sort": "1988-10",
+   "status": "SOURCE PENDING (snippets only; full articles not read)",
+   "page": "https://research.bucklerfamily.estate/evidence/ev-0270-bp-pension-fund-1988-sale-intercontinental-law-llandough-press/"
+  },
+  "EV-0276": {
+   "id": "EV-0276",
+   "kind": "evidence",
+   "title": "Press set, 1994–1996: Ideal Homes (Wales) built “Churchview Close”, Llandough (first buyers by January 1995); Persimmon bought Ideal Homes in early 1996 and sold the last house there by September 1996 (snippets)",
+   "date_display": "1994 – September 1996",
+   "date_sort": "1996-09",
+   "status": "SOURCE PENDING (snippets only)",
+   "page": "https://research.bucklerfamily.estate/evidence/ev-0276-churchview-close-llandough-ideal-homes-persimmon-1994-1996/"
+  },
+  "EV-0278": {
+   "id": "EV-0278",
+   "kind": "evidence",
+   "title": "National Library of Wales, Bute Estate records (NRA 581 Stuart): “LLANDOUGH MANOR, rentals, with Cogan and other manors”, 1808–1881 (R 6/27–45), and “LLANDOUGH MANOR, presentments, with other manors”, 1793–1934 (M 17/110–314)",
+   "date_display": "1793–1934 (presentments); 1808–1881 (rentals)",
+   "date_sort": "1793",
+   "status": "SOURCE PENDING (catalogue entries read 21 Oct 2026; volumes not seen)",
+   "page": "https://research.bucklerfamily.estate/evidence/ev-0278-nlw-bute-estate-records-llandough-manor-rentals-1808-1881-r-6-27-45-and-presentmen/"
+  },
+  "EV-0288": {
+   "id": "EV-0288",
+   "kind": "evidence",
+   "title": "Press search snippets, Nov 1968 – Feb 1969: Amalgamated Investment & Property bids for Western Ground Rents (Nov 1968); a counter-bid (Jan 1969); the WGR board favours Great Portland Estates (8 Feb 1969); British Petroleum makes an agreed cash bid of 17s a share, about £18–19 million, on 15 Feb 1969, to pass WGR’s properties “on to the” BP pension fund; Amalgamated’s offer lapses (18 Feb 1969)",
+   "date_display": "19 November 1968 – 18 February 1969",
+   "date_sort": "1968-11-19",
+   "status": "SOURCE PENDING (snippets read 21 Oct 2026)",
+   "page": "https://research.bucklerfamily.estate/evidence/ev-0288-snippets-only-press-on-the-1968-69-takeover-battle-for-western-ground-rents-ltd-en/"
+  },
+  "EV-0291": {
+   "id": "EV-0291",
+   "kind": "evidence",
+   "title": "National Library of Wales, Bute Estate Records: catalogue entries D153/1–8 (Llandough) and D242/1–27, D247/1–69, D258/1–110 (Pwllypant estate, p. Eglwysilan)",
+   "date_display": "D153: 1811–1912 · D242: 1775–1921 · D247: 1723–1895 · D258: 1867–1877 (catalogue dates)",
+   "date_sort": "1811",
+   "status": "HELD (catalogue text, read online 21 Oct 2026); the deeds and the plan on D153/4 SOURCE PENDING",
+   "page": "https://research.bucklerfamily.estate/evidence/ev-0291-nlw-bute-catalogue-d153-llandough-33-acres-great-house-farm-limeworks-and-pwllypant-d242-d247-d258/"
   }
  }
 }
