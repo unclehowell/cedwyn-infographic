@@ -10,11 +10,9 @@
   "status",
   "page"
  ],
- "synced_utc": "2026-11-08T06:41:46Z",
- "count": 40,
- "not_in_central": [
-  "EV-0424"
- ],
+ "synced_utc": "2026-11-09T07:10:02Z",
+ "count": 41,
+ "not_in_central": [],
  "items": {
   "EV-0003": {
    "id": "EV-0003",
@@ -375,6 +373,15 @@
    "date_sort": "1811",
    "status": "HELD (catalogue text, read online 21 Oct 2026); the deeds and the plan on D153/4 SOURCE PENDING",
    "page": "https://research.bucklerfamily.estate/evidence/ev-0291-nlw-bute-catalogue-d153-llandough-33-acres-great-house-farm-limeworks-and-pwllypant-d242-d247-d258/"
+  },
+  "EV-0424": {
+   "id": "EV-0424",
+   "kind": "evidence",
+   "title": "Ordnance Survey: Historical OS mapping records for Ty Mawr farm (27 Jun 2026–20 Oct 2026)",
+   "date_display": "2026-06-27 to 2026-11-06",
+   "date_sort": "2026-06-27",
+   "status": "not held",
+   "page": null
   }
  }
 }
