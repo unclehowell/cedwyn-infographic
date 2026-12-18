@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "title_chain_row.schema.json",
+  "title": "Title chain register row",
+  "description": "One instrument or registry event on one parcel. Draft, proposed under cedwyn-hive#51 step 2.",
+  "type": "object",
+  "required": ["row_id", "parcel", "kind", "source_state", "status", "description", "version"],
+  "properties": {
+    "row_id": {"type": "string", "pattern": "^TC-[A-Z0-9]+-[0-9]{3,}$"},
+    "parcel": {
+      "type": "object",
+      "required": ["label"],
+      "properties": {
+        "label": {"type": "string", "description": "Parcel A, Parcel B, woodland, green, or parcel_not_identified"},
+        "tithe_no": {"type": ["string", "null"]},
+        "os_field_no": {"type": ["string", "null"]},
+        "hmlr_title_no": {"type": ["string", "null"]},
+        "estate_slot_1_to_59": {"type": ["integer", "null"], "minimum": 1, "maximum": 59},
+        "would_identify": {"type": ["string", "null"], "description": "Required when label is parcel_not_identified"}
+      }
+    },
+    "kind": {"enum": ["conveyance", "lease_or_tenancy", "easement_or_right", "registration", "amalgamation", "alteration_of_deeds", "possession_or_occupation", "court_event", "demolition_or_change_of_use", "other"]},
+    "date": {"type": ["string", "null"], "description": "ISO date or partial (YYYY, YYYY-MM). Null if unknown."},
+    "date_precision": {"enum": ["day", "month", "year", "decade", "unknown"]},
+    "parties": {"type": "array", "items": {"type": "string"}, "description": "Organisations and, for historic deeds only, named parties already public on the site. No private personal data."},
+    "source_state": {"enum": ["instrument_inspected", "plan_inspected", "register_entry_inspected", "recited_in_judgment_or_register", "reported_by_party", "not_inspected"]},
+    "status": {"enum": ["confirmed_link", "recited", "working_theory", "gap"]},
+    "description": {"type": "string", "description": "Unbiased description only: artefact, creator, date, provenance, verbatim content, completeness. No motive or significance."},
+    "interpretation": {
+      "type": ["object", "null"],
+      "required": ["text", "signed_by", "date", "version", "confidence"],
+      "properties": {
+        "text": {"type": "string"},
+        "signed_by": {"type": "string"},
+        "date": {"type": "string"},
+        "version": {"type": "string"},
+        "confidence": {"enum": ["low", "low_medium", "medium", "medium_high", "high"]},
+        "evidence_for": {"type": "array", "items": {"type": "string"}},
+        "evidence_against": {"type": "array", "items": {"type": "string"}},
+        "innocent_explanations": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "settling_record": {"type": ["string", "null"], "description": "The record that would settle this row, and its holder."},
+    "catalogue_ids": {"type": "array", "items": {"type": "string"}, "description": "EV-/CE-/GHF-E ids, or empty with write_back.catalogue = GAP"},
+    "artefact_ids": {"type": "array", "items": {"type": "string"}},
+    "write_back": {
+      "type": "object",
+      "description": "Each value is an id/URL or the string GAP.",
+      "properties": {
+        "catalogue": {"type": "string"},
+        "chronology_ref": {"type": "string"},
+        "wales3d_beat": {"type": "string"},
+        "argentina_record_id": {"type": "string"},
+        "artefact_inventory": {"type": "string"}
+      }
+    },
+    "theory_refs": {"type": "array", "items": {"type": "string"}, "description": "e.g. T1, T2 from the main working theory"},
+    "version": {"type": "string"}
+  }
+}
